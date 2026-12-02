@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="HABIT TRACKER banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A1207"/>
+      <stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#FB7185" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#FBBF24" opacity="0.12"/>
+  <circle cx="855" cy="180" r="82" fill="none" stroke="#FBBF24" stroke-width="24"/><circle cx="990" cy="180" r="82" fill="none" stroke="#FB7185" stroke-width="24" opacity="0.9"/><path d="M930 82 C960 130 925 150 950 195 C920 185 900 145 930 82Z" fill="#FBBF24"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#FBBF24">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-1" fill="#FFFFFF">HABIT TRACKER</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">Streaks that stay honest.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#FB7185">Show up. Keep the chain.</text>
+  <rect x="64" y="282" width="112" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="120.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Habits</text><rect x="190" y="282" width="125" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="252.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Streaks</text><rect x="329" y="282" width="99" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="378.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Focus</text>
+</svg>

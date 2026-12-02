@@ -1,4 +1,6 @@
-# Habit Tracker — Streaks that stay honest
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Habit Tracker banner" width="100%">
+</p>
 
 Habit Tracker is a habit tracker prototype that keeps its streaks honest: a streak only counts days the habit was actually scheduled.
 
